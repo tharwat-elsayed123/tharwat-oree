@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+    <title>tharwat elsayed</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta name="descripion" content="موقع شخصي تعريفي ">
+   <meta name="keywords" content="ثروت السيد , tharwat elsayed , كلية الاعلام و كلية الاعلام وتكنولوجيا الاتصال , جامعة قنا , قسم الاعلام الالكتروني ,">
+   <meta name="author" content="ثروت السيد ">
+   <link rel="icon" type="image/png" href="tharwat.JPG">
+</head>
+<body> 
+       <header>
+        <div class="burger" onclick="toggleMenu()">
+             <span></span>
+             <span></span>
+             <span></span>
+        </div>
+        <nav class="nav">
+            <ol>
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li>
+                <a href="index3.html">About Me</a>
+            </li>
+            <li>
+                <a href="index2.html">Contact Me</a>
+            </li>
+            <li>
+                <a href="index1.html">My projects</a>
+            </li>
+            <li><button id="login-btn">Your profile</button>
+            </li>
+            </ol>
+        </nav>
+        <input type="search" placeholder="search">
+    </header>
+
+    <section>
+        <h1>موقعي الخاص</h1>
+       <img src="tharwat.JPG" alt="">
+    </section>
+    <section>
+        <h1>مهارتي الشخصية</h1>
+        <div>
+           <samp>Front-End Development</samp>
+           <br>
+           <samp>Digital Marketing Specialist</samp>
+           <br>
+           <samp>Videographer</samp>
+        </div>        
+    </section>
+    <section>
+        <h1>منصاتي الشخصية</h1>
+      <div class="links">
+        <a href="https://www.facebook.com/share/17HHVgKiz6/" class="icon fb"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.instagram.com/tharwat_elsayed1?igsh=a2xzc21qc3dyYmhm" class="icon ig"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </section>
+    <section id="login-section">
+        <form action="signin.php">
+            <h2>تسجيل الدخول</h2>
+            <label for="usare name"></label>
+            <input required maxlength="10" type="text" placeholder="usare name" name="signin">
+            <label for="email"></label>
+            <input readonly type="email" placeholder="email" name="signin">
+            <label for="password"></label>
+            <input required minlength="8" type="password" placeholder="password" name="signin">
+            <input type="submit" value="sign in">
+            <span id="close-login" class="close-login"></span>
+        </form>
+    </section>
+    <section>
+        <footer><p>tharwat elsayd</p></footer>
+    </section>
+    <style>
+.links {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 30px;
+  align-items: center;
+}
+
+.icon i {
+  font-size: 60px;
+  color: white;
+  transition: 0.3s;
+}
+
+.icon.fb i {
+  color: blue;
+}
+
+.icon.ig i {
+  background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5); 
+ -webkit-background-clip: text;
+  color: transparent;
+}
+
+.icon i:hover {
+  transform: scale(1.25);
+  filter: drop-shadow(0 0 10px white);
+}
+    </style>
+    <script>
+  const loginBtn = document.getElementById("login-btn");
+  const loginSection = document.getElementById("login-section");
+  const closeLogin = document.getElementById("close-login");
+
+  loginBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    loginSection.style.display = "flex";
+  });
+
+  closeLogin.addEventListener("click", () => {
+    loginSection.style.display = "none";
+  });
+
+  window.addEventListener("click", (e) => {
+    if (e.target === loginSection) {
+      loginSection.style.display = "none";
+    }
+  });
+</script>
+<script>
+function toggleMenu(){
+  document.querySelector(".nav").classList.toggle("active");
+}
+</script>
+</body>
+</html>
